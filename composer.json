@@ -1,0 +1,47 @@
+{
+  "name": "crawlora/vk",
+  "description": "PHP client for Crawlora's hosted VK API. Access public groups, profiles, clips, photos, music, podcasts, and marketplace data.",
+  "keywords": [
+    "crawlora",
+    "api-client",
+    "sdk",
+    "web-scraping",
+    "scraping-api",
+    "vk",
+    "vk-api",
+    "vk-scraper",
+    "vk-data",
+    "vk-public-groups",
+    "vk-profiles",
+    "vk-clips",
+    "vk-photos",
+    "vk-music",
+    "vk-podcasts",
+    "vk-marketplace-data"
+  ],
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Crawlora\\Vk\\": "php/src/Crawlora/Vk/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Crawlora\\Vk\\Tests\\": "php/tests/"
+    }
+  },
+  "scripts": {
+    "test": "php php/tests/client_test.php"
+  },
+  "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=vk-php-homepage",
+  "support": {
+    "source": "https://github.com/Crawlora-org/crawlora-vk",
+    "docs": "https://github.com/Crawlora-org/crawlora-vk/blob/main/php/README.md"
+  }
+}
